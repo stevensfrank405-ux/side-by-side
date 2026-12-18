@@ -1,1 +1,15 @@
-# side-by-side
+# Side by Side v20
+
+Run `python3 server.py` and open http://127.0.0.1:8000. In a second tab add `?guest=2` to the same address to create a separate test guest in this browser. Confirm the rules in both tabs, then select Agree & start chatting. Tap a message bubble for reactions and Reply, or swipe it right on touchscreens. Replies quote the original message; tap the quote to jump back when the original is still in the chat. The selected reaction appears in a separate badge below the message bubble. After 10 total messages with contributions from both guests, each guest can independently choose Save as friend. Both must agree. When they do, a single confirmation card appears in both chat timelines. On the main screen, select Friends. To return to the friend list without an active chat, start from the rules screen and open Friends from the main screen while searching. Invite and accept to start a fresh chat. Open the round avatar in the room header and select Block guest to end the chat, remove the friendship, and prevent both random matching and direct invitations for those two profiles.
+
+The timer only shows elapsed time. It never changes partners. If someone leaves, you decide when to select Next stranger.
+
+The avatar opens while searching, but partner actions remain inactive until matched. Friends opens its own screen and pauses any random search; select an online friend to send a chat invite. Find a stranger sits in the top bar. Choosing Leave chat and search again starts fresh matching without leaving the app, and the notification strip identifies incoming friend messages and invitations while the app is open. There are no push notifications or offline messages in this preview. Tab close requests a disconnect; idle expiry is the fallback.
+
+Searching dots pulse gently. Matched guests receive a short-lived typing signal, never an unsent draft. The indication clears on send, idle, or room change.
+
+On phones, the app uses a compact full-screen chat header, opens Friends from the avatar, and puts Next on the left and Send on the right of the composer. The chat fits the visible viewport, the message list shrinks before the composer, and common buttons are at least 44px tall. Browser behavior can differ with native keyboards.
+
+Start from the landing page. After reading the rules, choose Worldwide or a country filter; the optional country is self-declared, does not use IP geolocation, and is not shown to other guests. Both guests’ filters must allow the match. Message sounds are opt-in from the chat menu. Turning them on plays a sample; sends tick after acknowledgement and received messages use a two-note chime.
+
+The browser keeps a private guest token with no signup. Clearing site data or switching browsers does not recover an alias or its friendships. SQLite stores anonymous profiles, friends and blocks; ordinary message content and report excerpts stay in server memory only. Test aliases for multiple tabs are browser-local. Reports are not reviewed. Do not publish this development server; real moderation and deployment safeguards are still needed. Test: `python3 -m unittest -v`.
